@@ -1,5 +1,5 @@
 * npm uninstall -g angular-cli
-* npm cache clean or npm cache verify (if npm &gt; 5)
+* npm cache verify
 * npm install -g @angular/cli@latest
 
 ﻿//install angular, angular cli, typescript etc. you must have node.js runtime, and git and vscode(or another) installed( treesome) to get up and running
